@@ -14,7 +14,6 @@ Controles:
     durante o combate     1 atacar, 2 defender, 3 itens, 4 fugir
     MENU (painel)         volta à tela inicial (pontos/melhorias)
     F5                    começa uma nova run
-    F6                    liga/desliga o modo debug de combate
     ESC                   fecha menus ou pede confirmação para sair
 """
 
